@@ -13,8 +13,8 @@ Calculates total marks and percentage.
 Show grade A if percentage is 90 or more, otherwise grade B.
 
 This is my C++ project for students.
-## output
+## output:
 ![output](SMART%20STUDENT%20CALCULATOR.png)
 
-## CONCLUSION
+## CONCLUSION:
 This project helps student calculates total marks, percentage and grade easily.
