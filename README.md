@@ -1,7 +1,8 @@
 # SMART STUDENT CALCULATOR
-SECOND YEAR – COMPUTER SCIENCE
-15/12/2026
-DEVELOPED BY  MUHAMMAD  ANAS
+DEVELOPED BY  MUHAMMAD  ANAS<br>
+SECOND YEAR – COMPUTER SCIENCE<br>
+Date:15/12/2026<br>
+
 
 INTRODUCTION:
  This program takes student information, names and marks of seven subjects and calculates , total , percentage  and grade.
@@ -16,5 +17,5 @@ This is my C++ project for students.
 ## output:
 ![output](SMART%20STUDENT%20CALCULATOR.png)
 
-## CONCLUSION
+## CONCLUSION:
 This project helps student calculates total marks, percentage and grade easily.
